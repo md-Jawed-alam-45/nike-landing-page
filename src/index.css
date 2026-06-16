@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+button {
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  object-fit: cover;
+}
+
+.nav ul {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.login button {
+  padding: 10px 20px;
+  background-color: orangered;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.main-page {
+  padding: 20px 50px;
+}
+.hero-section {
+  display: flex;
+  align-items: center;
+  padding: 100px;
+}
+.left-content {
+  width: 50%;
+}
+.left-content h1 {
+  font-size: 50px;
+  font-weight: 600;
+}
+.right-content img {
+  object-fit: cover;
+  height: 350px;
+  margin-top: 10px;
+}
+.about {
+  text-transform: uppercase;
+  margin: 20px 0;
+  font-weight: 500;
+}
+.btn {
+  margin: 10px 0;
+}
+.btn .shop {
+  background-color: orangered;
+  border: none;
+  margin-right: 15px;
+  padding: 10px 20px;
+  color: white;
+  font-weight: 600;
+}
+.transparent {
+  background: transparent;
+  margin-right: 15px;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+.availability{
+  margin: 15px 0 5px;
+}
+.flipkart{
+  margin-right: 30px;
+  object-fit: cover;
+}
+.amazon{
+  object-fit: cover;
+
+}
+/* ========================= */
+/* Tablet (1024px) */
+/* ========================= */
+@media (max-width: 1024px) {
+  .main-page {
+    padding: 20px;
+  }
+
+  .hero-section {
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .left-content h1 {
+    font-size: 40px;
+  }
+
+  .right-content img {
+    height: 300px;
+  }
+}
+
+/* ========================= */
+/* Mobile (768px) */
+/* ========================= */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+  }
+
+  .left-content,
+  .right-content {
+    width: 100%;
+  }
+
+  .left-content h1 {
+    font-size: 32px;
+  }
+
+  .right-content img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .btn {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .btn .shop,
+  .transparent {
+    margin: 0;
+  }
+
+  .availability {
+    text-align: center;
+  }
+
+  .icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .flipkart,
+  .amazon {
+    margin: 0;
+  }
+}
+
+/* ========================= */
+/* Small Mobile (480px) */
+/* ========================= */
+@media (max-width: 480px) {
+  .left-content h1 {
+    font-size: 26px;
+  }
+
+  .about {
+    font-size: 14px;
+  }
+
+  .btn .shop,
+  .transparent {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .nav ul {
+    font-size: 18px;
+  }
+
+  .login button {
+    width: 100%;
+  }
+}
